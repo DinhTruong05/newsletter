@@ -1,0 +1,28 @@
+:root {
+    --primary: #8DF54E;
+    --secondary: #4EF58C;
+    --accent: #4EF554;
+    --text: #D3F54E;
+    --background: #4EF5C5;
+}
+
+body {
+    background-color: var(--background);
+}
+
+.card-header {
+    background-color: var(--primary);
+}
+
+.btn {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.btn:hover {
+    background-color: var(--primary);
+}
+
+.card-footer {
+    background-color: var(--accent);
+}
